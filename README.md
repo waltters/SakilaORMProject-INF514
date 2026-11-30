@@ -40,8 +40,6 @@ java -jar SakilaORMProject.jar
 * `doc.zip` — Documentación técnica generada con **Javadoc**.
 * Diagrama UML de clases del sistema.
 
----
 
-## Autor
-* **Proyecto Académico:** INF514 - Programación II Java
-* **Profesor:** Silverio Del Orbe
+
+
