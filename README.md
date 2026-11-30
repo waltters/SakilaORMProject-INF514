@@ -1,6 +1,6 @@
 # Sakila ORM Data Manager (Java & MySQL)
 
-Proyecto final de **INF514 - Programación II (Java)**. Implementación de un gestor de datos ORM desde cero bajo arquitectura **MVC** conectado mediante JDBC a la base de datos relacional `mysql.sakila`.
+Proyecto final - Programación II **. Implementación de un gestor de datos ORM desde cero bajo arquitectura **MVC** conectado mediante JDBC a la base de datos relacional `mysql.sakila`.
 
 ---
 
