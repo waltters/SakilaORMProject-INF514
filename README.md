@@ -17,4 +17,8 @@ El código fuente está organizado bajo el paquete raíz `com.sakila`, aplicando
 
 
 
+## Autor
+* **Estudiante:** Walter Romero (100416273)
+* **Asignatura:** INF514 - Programación II 
+* **Docente:** Silverio Del Orbe
 
