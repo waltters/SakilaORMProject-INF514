@@ -15,31 +15,6 @@ El código fuente está organizado bajo el paquete raíz `com.sakila`, aplicando
 * **`com.sakila.utils`**: Gestión de conexión Singleton a MySQL (`DatabaseConnection`) y validaciones de entrada mediante expresiones regulares (`ValidatorUtil`).
 * **`com.sakila.views`**: Interfaz interactiva por consola (`MainApp`) con control integral de excepciones.
 
----
-
-## Requisitos y Ejecución
-
-### Prerrequisitos
-* **Java JDK 17** o superior.
-* **MySQL Server 8.0+** con la base de datos de ejemplo **`sakila`** instalada en `localhost:3306`.
-* **MySQL Connector/J** (incluido dentro del ejecutable `SakilaORMProject.jar`).
-
-### Ejecución desde el archivo JAR
-1. Asegúrate de que el servicio de MySQL esté activo con la base de datos `sakila`.
-2. Ejecuta en la terminal dentro de la carpeta raíz del proyecto:
-```bash
-java -jar SakilaORMProject.jar
-```
-
----
-
-## Entregables Incluidos en el Repositorio
-
-* `src/` — Código fuente completo organizado por capas MVC.
-* `SakilaORMProject.jar` — Archivo ejecutable compilado con dependencias empaquetadas.
-* `doc.zip` — Documentación técnica generada con **Javadoc**.
-* Diagrama UML de clases del sistema.
-
 
 
 
